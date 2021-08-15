@@ -1,5 +1,0 @@
-* [Basic usage of `dukascopy-node`](https://github.com/Leo4815162342/dukascopy-tools/wiki/Basic-usage-of-dukascopy-node)
-* [Downloading tick data](https://github.com/Leo4815162342/dukascopy-tools/wiki/Downloading-tick-data)
-* [Downloading data with cache](https://github.com/Leo4815162342/dukascopy-tools/wiki/Downloading-data-with-cache)
-* [Downloading data with custom batching](https://github.com/Leo4815162342/dukascopy-tools/wiki/Downloading-data-with-custom-batching)
-* [Usage with typescript](https://github.com/Leo4815162342/dukascopy-tools/wiki/Usage-with-typescript)
