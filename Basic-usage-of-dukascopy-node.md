@@ -1,5 +1,3 @@
-## Basic usage of `dukascopy-node`
-
 There are three basic output formats: `array`, `json` and `csv`
 
 ### [basic-array.js](https://github.com/Leo4815162342/dukascopy-node/blob/master/examples/basic/basic-array.js)
