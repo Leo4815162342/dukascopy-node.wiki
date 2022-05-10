@@ -10,7 +10,7 @@ npx dukascopy-cli -i btcusd -from 2019-01-01 -to 2019-01-14 -t m1 -f json
 
 ![dukascopy-node-cli](https://user-images.githubusercontent.com/12486774/165928641-ae7ea6f7-c5a9-4ab6-b153-c6bef5076433.gif)
 
-The data file will be saved into the directory specified by `-dir` (`--directory`) parameter (which is `'./download'` folder be default).
+The data file will be saved into the directory specified by `-dir` (`--directory`) parameter (which is `'./download'` folder by default).
 
 In case of issues, see [Debugging](https://github.com/Leo4815162342/dukascopy-node/wiki/Debugging) section of the Wiki.
 
