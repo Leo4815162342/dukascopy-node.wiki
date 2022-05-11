@@ -30,6 +30,10 @@ or via CLI:
 npx dukascopy-cli -i eurusd -from 2021-03-30 -to 2021-03-31 -t tick -f json
 ```
 
+
+https://user-images.githubusercontent.com/12486774/167947082-ba0a9f63-28da-4902-80f3-09afad635449.mov
+
+
 Output shape:
 
 ```json
