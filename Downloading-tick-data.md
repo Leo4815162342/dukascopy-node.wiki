@@ -24,6 +24,11 @@ const { getHistoricRates } = require('dukascopy-node');
   }
 })();
 ```
+or via CLI:
+
+```bash
+npx dukascopy-cli -i eurusd -from 2021-03-30 -to 2021-03-31 -t tick -f json
+```
 
 Output shape:
 
