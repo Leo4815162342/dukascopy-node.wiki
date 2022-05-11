@@ -31,7 +31,9 @@ npx dukascopy-cli -i eurusd -from 2021-03-30 -to 2021-03-31 -t tick -f json
 ```
 
 
-https://user-images.githubusercontent.com/12486774/167947082-ba0a9f63-28da-4902-80f3-09afad635449.mov
+https://user-images.githubusercontent.com/12486774/167947325-de95f0bc-d24b-45a7-990b-c26810a1fa54.mp4
+
+
 
 
 Output shape:
