@@ -8,3 +8,4 @@ Table of contents:
 * [Downloading data with CLI](https://github.com/Leo4815162342/dukascopy-node/wiki/Downloading-data-with-CLI)
 * [Information on empty responses](https://github.com/Leo4815162342/dukascopy-node/wiki/Information-on-empty-responses)
 * [Debugging](https://github.com/Leo4815162342/dukascopy-node/wiki/Debugging)
+* [Download date via Web App online](https://github.com/Leo4815162342/dukascopy-node/wiki/web-app)
