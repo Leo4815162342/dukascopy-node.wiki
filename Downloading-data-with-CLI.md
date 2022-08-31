@@ -5,7 +5,7 @@ Prior to version `1.13.0` CLI functionality was distributed as a separate packag
 After you install `dukascopy-node`, you can use it via CLI in the following way:
 
 ```bash
-npx dukascopy-cli -i btcusd -from 2019-01-01 -to 2019-01-14 -t m1 -f json
+npx dukascopy-node -i btcusd -from 2019-01-01 -to 2019-01-14 -t m1 -f json
 ```
 
 ![dukascopy-node-cli](https://user-images.githubusercontent.com/12486774/170841768-e59570a1-d9aa-4655-9a57-8e5e2543a725.gif)
