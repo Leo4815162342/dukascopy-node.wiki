@@ -4,6 +4,12 @@ In some cases such list of URLs can be huge. Since we do not want to overwhelm D
 
 For example - fetching historical price data for `eurusd` for the whole month of June in 2019, with minutely aggregation (`m1` timeframe):
 
+#### via CLI
+```bash
+npx dukascopy-node -i eurusd -from 2019-06-01 -to 2019-07-01 -t m1
+```
+
+#### via Node
 ```javascript
 const { getHistoricalRates } = require('dukascopy-node');
 
