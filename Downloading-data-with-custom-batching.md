@@ -81,8 +81,13 @@ This can also be expressed as a sequence of the following steps:
 
 If you want to change those values, to let's say `batchSize: 15` and `pauseBetweenBatchesMs: 2000`
 
-### Example: [with-custom-batching.js](https://github.com/Leo4815162342/dukascopy-node/blob/master/examples/with-custom-batching/with-custom-batching.js)
 
+#### via CLI
+```bash
+npx dukascopy-node -i eurusd -from 2019-06-01 -to 2019-07-01 -t m1 -bs 15 -bp 2000
+```
+
+#### via Node
 ```javascript
 const { getHistoricalRates } = require('dukascopy-node');
 
@@ -114,6 +119,8 @@ you can expect the following sequence of steps
 3) Download URLs in group 2 (items 15-30)
 ```
 
- ### ❗Keep in mind❗
+### Example: [with-custom-batching.js](https://github.com/Leo4815162342/dukascopy-node/blob/master/examples/with-custom-batching/with-custom-batching.js)
+
+### ❗Keep in mind❗
 
 If you want to download a significant volume of data (for example tick data for large periods of time: months, years, etc.), it's recommended to tweak those values: minimize `batchSize` and maximize `pauseBetweenBatchesMs` - with that you have higher chances to download the requested data.
