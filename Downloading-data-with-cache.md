@@ -1,4 +1,4 @@
-Be default caching capabilities are disabled.
+By default caching capabilities are disabled.
 
 In order to enable them, set `useCache` flag to `true` and optionally specify the `cacheFolderPath` (default is `.dukascopy-cache`).
 
