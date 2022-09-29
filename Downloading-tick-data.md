@@ -48,4 +48,6 @@ Full example output: [with-tick-data.output.json](https://github.com/Leo48151623
 
  ### ❗Keep in mind❗
 
-When downloading tick data, expect slow loading times and big output, and consider adjusting `batchSize` and `pauseBetweenBatchesMs` parameters. More info: [With custom batching](https://github.com/Leo4815162342/dukascopy-node/wiki/Downloading-data-with-custom-batching)
+When downloading tick data for long time ranges, expect the size of the output files to be very big (gigabytes of data)/
+
+On top of that expect slow loading times and big output, and consider adjusting `batchSize` and `pauseBetweenBatchesMs` parameters. More info: [With custom batching](https://github.com/Leo4815162342/dukascopy-node/wiki/Downloading-data-with-custom-batching)
