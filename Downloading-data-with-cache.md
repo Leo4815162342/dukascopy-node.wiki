@@ -8,6 +8,8 @@ All the binary artifacts (which are downloaded from the dukascopy servers) will 
 
 ---
 
+via CLI:
+
 ```bash
 npx dukascopy-node -i eurusd -from 2021-02-01 -to 2021-03-01 -t d1 -f json --cache
 ```
